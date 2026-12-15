@@ -1,0 +1,50 @@
+{
+  "repository": "world-law-us-05",
+  "counts": {
+    "distinctCodeSections": 1900,
+    "distinctSourceIdentifiers": 1900,
+    "sourceSnapshotRecords": 1900,
+    "sourceTitlePackages": 1,
+    "codeTitlePackages": 1,
+    "appendixPackages": 0,
+    "compiledActSections": 0,
+    "federalCourtRules": 0,
+    "localNormativeBodyDocuments": 1854,
+    "sourceExcerptDocuments": 46,
+    "tableExcerptDocuments": 46,
+    "figureExcerptDocuments": 0,
+    "localLawDocuments": 1900,
+    "localHtmlPages": 1909,
+    "sitemapUrls": 1909,
+    "immutableReleaseSitemapURLs": 1904,
+    "noteContainedSectionsNotCounted": 115,
+    "emptyStatusOnlySourceBlocksNotCounted": 262,
+    "ruleReferencePlaceholdersNotCounted": 0,
+    "externalScheduleReferencesNotCounted": 0
+  },
+  "asOf": "2026-12-15T01:58:03.444713+00:00",
+  "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+  "sourceFamilies": [
+    "OLRC-USLM-nonpositive-law-code-sections"
+  ],
+  "immutableReleaseDirectories": [
+    {
+      "base": "https://nanalab.kr/world-law-us-05/source-releases/us-title26-pl119-154-20261215/",
+      "sitemapURL": "https://nanalab.kr/world-law-us-05/source-releases/us-title26-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPaths": {
+        "ko": "source-releases/us-title26-pl119-154-20261215/index.html",
+        "en": "source-releases/us-title26-pl119-154-20261215/en/index.html",
+        "zh": "source-releases/us-title26-pl119-154-20261215/zh/index.html",
+        "es": "source-releases/us-title26-pl119-154-20261215/es/index.html"
+      },
+      "sourceSnapshots": 1900,
+      "codeSectionSnapshots": 1900,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "sitemapURLs": 1904
+    }
+  ],
+  "sourceScope": "Official Title 26 non-positive-law compilation snapshots, retaining only independently matched federal legislative wording and factual citations. The metadata does not deny enactment of the underlying Internal Revenue Code legislation. Do not assign every current provision to the 1954 enactment or infer current commencement from a credit, XML creation, release or retrieval date. All 1900 own bodies, headings and provided credits match actual official HTML. Preserve case-sensitive identifiers, original punctuation, source hierarchy and legal words. 149 bounded factual repeal fields were inspected; 146 exact Pub. L. references and 11804 SourceCredit display comparisons apply only to observed comparison fields, never global body normalization. Preserve the two source-bound number footnotes in 9815 and 9822 separately from their Code numbers; omit their editorial notes at their source positions. Omit 75 normative whole tables at original positions in 46 expressly partial pages; 4486 foreign XHTML nodes lie in these tables and another 3298 in separately omitted editorial notes. All 7784 foreign nodes remain omitted. Preserve 217 reviewed structural nodes, including the operative 3231(d) proviso, original attributes, children, text and tails. Classify 249 own and 13 combined empty status blocks separately; do not reconstruct missing bodies or count 115 note-contained sections as admitted laws. Retain statutory references to ASTM, Moody’s, Standard and Poor’s, software, databases, royalties, marks, artwork and confidentiality duties only. No underlying private standard, index data, publication, software, artwork, contract, tax return, personal data or trade secret is reproduced or licensed. Public-domain database language is a tax-definition condition, not an independent reuse permission. Preserve the identical 3123/3307 wording in distinct FICA/FUTA identities and credits; 1899 exact retained wordings are new to the prior US directory, not nationally unique meanings. Preserve historical editions and existing originals. Eligible separately enacted notes remain in scope. No completeness, current legal force, tax advice, present funding, human review, indexing or ad-delivery guarantee.",
+  "humanLegalReview": false,
+  "currentLegalForceCertified": false
+}
